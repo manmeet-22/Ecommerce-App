@@ -11,8 +11,8 @@
 	<groupId>com.manmeet</groupId>
 	<artifactId>ProductCatalogService</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
+	<name>ProductCatalogService</name>
+	<description>ProductCatalogService</description>
 	<url/>
 	<licenses>
 		<license/>
